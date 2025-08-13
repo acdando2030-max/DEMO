@@ -1,2 +1,1 @@
-# DEMO
-DEMO FOR GITHUB
+print("HELLO WORLD") 
